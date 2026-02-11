@@ -1,0 +1,11 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略本地环境变量和秘钥
+.env
+.streamlit/secrets.toml
+
+# 忽略数据缓存
+*.csv
+*.xlsx

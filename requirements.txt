@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+akshare
+pandas
+plotly
+requests
